@@ -893,7 +893,7 @@ function renderSettings() {
     <button class="panel link" data-go="help"><h3>Help · 5 steps</h3><p class="note">How Sana works, on one screen.</p></button>
     <section class="panel"><h3>My data</h3><p class="note">Everything stays on this device. Save a copy now and then, or to move to a new phone.</p>
       <div class="row" style="margin-top:10px"><button class="btn sm" id="exp">Save my data</button><button class="btn soft sm" id="imp">Load a saved copy</button></div></section>
-    <section class="panel"><h3>Use Sana anywhere</h3><p class="note">Your Sana link: <b>oshakkman.github.io/trasanaxOOS</b>. Open it, tap <b>Share → Add to Home Screen</b>, then open it once from the icon while online. After that it works with no internet. Notes stay on this phone, so use <b>Save my data</b> now and then.</p></section>
+    <section class="panel"><h3>Use Sana anywhere</h3><p class="note">Your Sana link: <b>oshakkman.github.io/Sana-by-OOS-Digital-Studio</b>. Open it, tap <b>Share → Add to Home Screen</b>, then open it once from the icon while online. After that it works with no internet. Notes stay on this phone, so use <b>Save my data</b> now and then.</p></section>
   </div>`;
   $$("[data-go]").forEach(b => b.onclick = () => (b.dataset.go === "brand" ? renderBrand : renderHelp)());
   $("#exp").onclick = () => saveBlob(new Blob([JSON.stringify({ brand: BRAND, log: LOG, plan: PLAN, saved: new Date().toISOString() }, null, 2)], { type: "application/json" }), `sana-backup-${today()}.json`);
