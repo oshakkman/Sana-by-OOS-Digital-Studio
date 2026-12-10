@@ -160,6 +160,54 @@ input[type=text],input[type=number],input[type=url],textarea,select{background:#
 .b-t b{font:700 clamp(1.5rem,5vw,2.2rem) var(--fd)}.b-t span{font-family:var(--fa);opacity:.9}.b-t em{font:700 3rem var(--fd);font-style:normal;min-height:1.1em}
 .b-left{position:absolute;bottom:calc(30px + env(safe-area-inset-bottom));opacity:.7;font-variant-numeric:tabular-nums}
 .x2{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:24px;cursor:pointer}
+
+/* Smart create, Learn, tour */
+.learnbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line,#e4d9d2);background:var(--card);border-radius:999px;padding:7px 12px 7px 9px;font:700 13px/1 inherit;color:var(--ink);cursor:pointer;margin-left:8px;min-height:36px}
+.learnbtn svg{width:18px;height:18px}
+@media (max-width:420px){.learnbtn span{display:none}.learnbtn{padding:8px}}
+.smart{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:0;border-radius:20px;padding:18px;color:#fff;cursor:pointer;margin-top:6px;box-shadow:0 10px 24px -14px rgba(120,40,20,.6)}
+.smart .si{font-size:26px;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
+.smart b{display:block;font-size:18px;margin-bottom:4px}.smart small{display:block;font-size:13.5px;line-height:1.4;opacity:.9}.smart .arr{font-size:28px;margin-left:auto;opacity:.8}
+.stepper{display:flex;gap:6px;margin:4px 0 14px;flex-wrap:wrap}.stepper span{font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink-3)}
+.stepper .on{background:var(--ink);color:#191115;border-color:var(--ink)}.stepper .done{color:#e8a58b}
+.types{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.type{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px;cursor:pointer;min-height:118px;color:var(--ink)}
+.type[aria-pressed=true]{border-color:#e8a58b;box-shadow:0 0 0 3px rgba(162,57,35,.14)}
+.type .ti{font-size:24px}.type b{font-size:15px}.type small{font-size:12.5px;color:var(--ink-3);line-height:1.35}
+.chips.wrap{flex-wrap:wrap}.chip small{font-weight:500;opacity:.7;margin-left:4px}
+.list{display:grid;gap:8px}.li{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--ink)}
+.li[aria-pressed=true]{border-color:#e8a58b;box-shadow:0 0 0 3px rgba(162,57,35,.12)}.li b{display:block;font-size:15px}.li small{display:block;color:var(--ink-3);margin-top:3px}
+.sc-foot{position:sticky;bottom:calc(74px + env(safe-area-inset-bottom));padding:14px 0 4px;background:linear-gradient(transparent,var(--paper) 30%);margin-top:16px;z-index:5}
+.tabsrow{display:flex;gap:6px;overflow-x:auto;margin:16px 0 10px;padding-bottom:4px;scrollbar-width:none}.tabsrow::-webkit-scrollbar{display:none}
+.tabsrow button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;font-weight:700;font-size:13.5px;cursor:pointer;color:var(--ink)}
+.tabsrow button[aria-pressed=true]{background:var(--ink);color:#191115;border-color:var(--ink)}
+.kv{border-top:1px solid var(--line);padding:10px 0}.kv span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}.kv p{margin:4px 0 6px}
+.capcard{margin-bottom:14px}.capcard .cap{margin-top:8px;max-height:260px;overflow:auto}
+.plan-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}.plan-list li{display:grid;grid-template-columns:64px 1fr;gap:2px 10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.plan-list li b{grid-row:span 2;font-size:12.5px;color:#e8a58b}.plan-list li p{margin:0;font-weight:600}.plan-list li small{color:var(--ink-3)}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:8px}.checks li{display:flex;gap:10px;align-items:flex-start}.checks span{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;background:#24382a;color:#9fd0ac}.checks .warn span{background:#3b2226;color:#e8a58b}
+#lq{width:100%;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);font:inherit;font-size:16px;background:#fff}
+details.learn{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;padding:0 14px}
+details.learn summary{cursor:pointer;padding:14px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}details.learn summary::after{content:"+";color:#e8a58b;font-size:20px;line-height:1}details.learn[open] summary::after{content:"–"}
+details.learn summary::-webkit-details-marker{display:none}details.learn ol{margin:0 0 12px;padding-left:20px;line-height:1.5}details.learn .btn{margin-bottom:14px}
+.flash{animation:flash 1.2s ease 2}@keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(162,57,35,0)}50%{box-shadow:0 0 0 6px rgba(162,57,35,.35)}}
+#tour{position:fixed;inset:0;z-index:100}
+#tour .t-dim{position:absolute;inset:0;background:rgba(8,5,7,.72)}
+#tour .t-ring{position:absolute;border-radius:16px;box-shadow:0 0 0 9999px rgba(8,5,7,.72),0 0 0 3px #e8a58b;transition:all .3s ease;pointer-events:none}
+#tour .t-card{position:absolute;left:50%;transform:translateX(-50%);width:min(92vw,420px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:20px 20px 16px;box-shadow:0 20px 50px -20px rgba(0,0,0,.5);animation:tIn .3s ease}
+#tour .t-card.mid{top:50%;transform:translate(-50%,-50%)}
+@keyframes tIn{from{opacity:0;margin-top:8px}to{opacity:1;margin-top:0}}
+#tour h2{font-family:Merriweather,serif;font-size:21px;margin:4px 0 8px;line-height:1.25}#tour h2 span{font-family:"IBM Plex Sans Arabic";font-weight:600;color:#e8a58b;font-size:17px;margin-left:6px}
+#tour p{margin:0;line-height:1.5}#tour .t-step{font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase}
+.t-dots{display:flex;gap:6px;margin:14px 0 12px}.t-dots i{width:7px;height:7px;border-radius:50%;background:#4a3a3e}.t-dots i.on{background:var(--clay,#a23923);width:20px;border-radius:4px}
+.t-btns{justify-content:flex-end;gap:8px}
+@media (prefers-reduced-motion:reduce){#tour .t-ring,#tour .t-card{transition:none;animation:none}.flash{animation:none;outline:3px solid #a23923}}
+.type,.li,details.learn summary,.tabsrow button{color:var(--ink)}
+.learnbtn{color:var(--on-night)}
+.smart{background:linear-gradient(135deg,#a23923,#6d2a29)}
+#lq{background:var(--card)!important;color:var(--ink)!important}
+.checks li{color:var(--ink)}
+#scNext:disabled{opacity:.45}
 </style>
 </head>
 <body>
@@ -176,6 +224,7 @@ input[type=text],input[type=number],input[type=url],textarea,select{background:#
   <svg class="mark" viewBox="0 0 89 50" aria-hidden="true"><use href="#logo"/></svg>
   <div class="brandline"><b>Sana</b> <span class="by">by OOS — Digital Studio</span></div>
   <span class="sp"><i></i>Works offline</span>
+  <button class="learnbtn" id="learnBtn" aria-label="Learn: how-tos and the welcome tour"><svg><use href="#t-help"/></svg><span>Learn</span></button>
 </header>
 <main id="app"></main>
 <nav class="tabs" aria-label="Sana">
@@ -234,7 +283,7 @@ function toast(t) { const d = document.createElement("div"); d.className = "toas
 const DEFAULT_BRAND = {
   colors: { clay: "#a23923", deep: "#6d2a29", paper: "#efebe9", ink: "#191115", night: "#191115", glow: "#e48d6b", forest: "#3f5b46" },
   display: "Merriweather", body: "Source Sans 3", arabic: "Reem Kufi",
-  handle: "@tra.sana", website: "https://chipper-peony-3c8992.netlify.app",
+  handle: "@tra.sana", website: "https://mellow-meerkat-aea486.netlify.app",
   character: "sketch", logo: "",
   signatures: ["Breathe, listen, move.", "إنت الدوا. tra.sana", "Slowly. على مهل."],
   hooks: ["Pause here for a moment.", "Your body is talking. Let's listen.", "Small is enough today.", "Try this before you open your laptop.", "One breath at a time."],
@@ -243,7 +292,7 @@ const DEFAULT_BRAND = {
   hashtags: "#yoga #breathwork #meditation #amman #يوغا #تنفس #movement #trasana"
 };
 let BRAND = Object.assign(structuredClone(DEFAULT_BRAND), store.get("sana.brand", {}));
-if (/claude\.ai\/artifact/.test(BRAND.website || "")) BRAND.website = DEFAULT_BRAND.website;
+if (/claude\.ai\/artifact|chipper-peony/.test(BRAND.website || "")) BRAND.website = DEFAULT_BRAND.website;
 const saveBrand = () => store.set("sana.brand", BRAND);
 const FONTS = { display: ["Merriweather", "Georgia"], body: ["Source Sans 3", "Helvetica"], arabic: ["Reem Kufi", "IBM Plex Sans Arabic"] };
 
@@ -586,6 +635,7 @@ async function downloadVideo() {
 function pick(arr, k) { return arr.length ? arr[(k % arr.length + arr.length) % arr.length] : ""; }
 function tags(n) { return BRAND.hashtags.split(/\s+/).filter(Boolean).slice(0, n).join(" "); }
 function captionFor() {
+  if (S.pack && S.capSeed === 0) { const pl = F().plat; const c = S.pack.cap[pl === "site" ? "site" : pl] || S.pack.cap.ig; return c; }
   const f = F(), k = S.capSeed, hook = pick(BRAND.hooks, k), hookAr = pick(BRAND.hooksAr, k), close = pick(BRAND.closers, k + 1), s = BRAND.signatures[0] || "";
   const main = S.headline, body = S.body || S.small, ar = S.ar, site = siteLabel();
   if (f.id === "walk") { const wk = WALKS[S.walk]; return `${wk.name} on tra.sana, in ${wk.steps.length} taps.\n${wk.ar}\n\n${wk.steps.map((x, i) => `${i + 1}. ${x.cap}`).join("\n")}\n\nFree, no account needed: ${site}\n\n${tags(5)}`; }
@@ -613,12 +663,15 @@ function setMedia(file) {
 
 /* ================= Screens ================= */
 let tab = "today";
-function setTab(t) { tab = t; $$(".tabs button").forEach(b => b.setAttribute("aria-current", b.dataset.tab === t)); stopPreview(); render(); window.scrollTo(0, 0); }
-function render() { cancelAnimationFrame(raf); ({ today: renderToday, make: S.fmt ? renderEditor : renderFormats, plan: renderPlan, web: renderWeb, settings: renderSettings })[tab](); }
+function setTab(t) { if (t !== "make" || tab === "make") SC = null; tab = t; $$(".tabs button").forEach(b => b.setAttribute("aria-current", b.dataset.tab === t)); stopPreview(); render(); window.scrollTo(0, 0); }
+function render() { cancelAnimationFrame(raf); if (tab === "make" && SC && !S.fmt) return renderStudio(); ({ today: renderToday, make: S.fmt ? renderEditor : renderFormats, learn: () => renderLearn(), plan: renderPlan, web: renderWeb, settings: renderSettings })[tab](); }
 function renderFormats() {
   const groups = [...new Set(FORMATS.map(f => f.g))];
-  $("#app").innerHTML = `<p class="eyebrow">Make</p><h1 class="h1">What would you like to make?</h1><p class="sub">Pick one. Then add your photo, video or recording, change the words, and download.</p>
+  $("#app").innerHTML = `<p class="eyebrow">Make</p><h1 class="h1">What would you like to make?</h1>
+  <button class="smart" id="smartGo"><span class="si">✦</span><span><b>Smart create</b><small>Start from an idea. Sana writes the headlines, captions for every platform, the carousel, the reel script and the hashtags, then designs it.</small></span><span class="arr">›</span></button>
+  <p class="sub" style="margin-top:18px">Or start from a format. Add your photo, video or recording, change the words, and download.</p>
   ${groups.map(g => `<p class="grp">${g}</p><div class="fgrid">${FORMATS.filter(f => f.g === g).map(f => { const s = 46 / Math.max(f.w, f.h); return `<button class="ftile" data-fmt="${f.id}"><span class="shape ${["video", "walk"].includes(f.k) ? "v" : ""}" style="width:${Math.round(f.w * s)}px;height:${Math.round(f.h * s)}px"></span><b>${f.g === "Website" ? f.name : f.g + " " + f.name.toLowerCase()}</b><small>${f.sub || (f.k === "video" ? "Video" : f.k === "carousel" ? "Several pictures" : "Picture")} · ${f.w}×${f.h}</small></button>`; }).join("")}</div>`).join("")}`;
+  $("#smartGo").onclick = () => openStudio();
 }
 function field(id, label, val, opts = {}) { const ar = isAr(val) || opts.ar; return `<label class="f"><span>${label}${opts.hint ? ` <small>${opts.hint}</small>` : ""}</span>${opts.area ? `<textarea data-k="${id}" ${ar ? 'dir="rtl"' : ""}>${esc(val)}</textarea>` : `<input type="text" data-k="${id}" value="${esc(val)}" ${ar ? 'dir="rtl"' : ""}>`}</label>`; }
 function renderEditor() {
@@ -643,7 +696,7 @@ function renderEditor() {
         ${k === "breathe" ? `<p class="note" style="margin:12px 0 6px">Picture or moving?</p><div class="seg"><button data-move="0" aria-pressed="${!S.breatheMove}">Picture</button><button data-move="1" aria-pressed="${S.breatheMove}">Moving circle (video)</button></div>` : ""}
         <label class="row" style="margin-top:12px;font-size:14px;font-weight:600"><input type="checkbox" id="sigBox" ${S.sig ? "checked" : ""}> Add my signature line</label>
       </section>
-      <section class="panel"><h3><span class="n">${k === "walk" ? 2 : 3}</span>Words</h3>${wordsPanel(f)}</section>
+      <section class="panel"><h3><span class="n">${k === "walk" ? 2 : 3}</span>Words</h3>${S.pack && k !== "walk" ? `<div class="row" style="margin-bottom:10px"><button class="btn soft sm" id="nextHead">↻ Next headline</button><button class="btn soft sm" id="backPack">‹ Back to my content pack</button></div>` : ""}${wordsPanel(f)}</section>
       <section class="panel"><h3><span class="n">${k === "walk" ? 3 : 4}</span>Download</h3>
         <div class="row">${k === "carousel" ? `<button class="btn wide" id="dlZip">Download all ${S.slides.length} slides</button><button class="btn soft sm" id="dlOne">Just this slide</button>` : mv ? `<button class="btn wide" id="dlVid">Download video</button><button class="btn soft sm" id="dlOne">Download cover picture</button>` : `<button class="btn wide" id="dlOne">Download picture</button>`}</div>
         <p class="grp" style="margin-top:16px">Caption ${f.plat === "yt" ? "(title + description)" : ""}</p>
@@ -688,7 +741,9 @@ function bindEditor() {
   $$("[data-k]").forEach(inp => inp.oninput = () => { setPath(inp.dataset.k, inp.value); if (inp.type !== "number") inp.dir = isAr(inp.value) ? "rtl" : "ltr"; const s = inp.dataset.k.match(/^s\.(\d+)/); if (s) S.slide = +s[1]; draw(); $("#capBox").textContent = captionFor(); });
   $("#pvPlay") && ($("#pvPlay").onclick = () => { playing ? stopPreview() : startPreview(); $("#pvPlay").textContent = playing ? "Pause preview" : "▶ Play preview"; });
   $("#dlOne").onclick = downloadImage; $("#dlZip") && ($("#dlZip").onclick = downloadCarousel); $("#dlVid") && ($("#dlVid").onclick = downloadVideo);
-  $("#capCopy").onclick = () => copy($("#capBox").textContent); $("#capNew").onclick = () => { S.capSeed++; $("#capBox").textContent = captionFor(); };
+  $("#nextHead") && ($("#nextHead").onclick = () => { const P = S.pack; P.heads.push(P.heads.shift()); S.headline = P.heads[0]; if (S.slides[0]) S.slides[0].headline = P.heads[0]; renderEditor(); });
+  $("#backPack") && ($("#backPack").onclick = () => { const P = S.pack; stopPreview(); SC = Object.assign({ step: 2, view: "heads" }, P.src); SC.pack = P; S.fmt = null; renderPack(); window.scrollTo(0, 0); });
+  $("#capCopy").onclick = () => copy($("#capBox").textContent); $("#capNew").onclick = () => { if (S.pack) { const h = S.pack.heads; S.pack = makePack({ ...S.pack.src, seed: S.pack.src.seed + 97 }); S.pack.heads = h; $("#capBox").textContent = captionFor(); return; } S.capSeed++; $("#capBox").textContent = captionFor(); };
 }
 async function copy(t) { try { await navigator.clipboard.writeText(t); toast("Copied"); } catch { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); toast("Copied"); } }
 
@@ -762,9 +817,10 @@ function renderHelp() {
 
 /* ================= Start ================= */
 $$(".tabs button").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+$("#learnBtn").onclick = () => { $$(".tabs button").forEach(b => b.setAttribute("aria-current", false)); SC = null; tab = "learn"; renderLearn(); window.scrollTo(0, 0); };
 document.addEventListener("click", e => { if (e.target.closest("[data-back]")) return renderSettings(); const t = e.target.closest("[data-fmt]"); if (t) { S.fmt = t.dataset.fmt; S.slide = 0; const f = F(); S.dur = f.dur || 15; if (f.id === "listen" || f.id === "yt_short" || f.id === "ig_reel") S.style = "night"; else if (S.style === "night" && f.k === "image") S.style = "paper"; renderEditor(); window.scrollTo(0, 0); } });
 $("#fileIn").onchange = e => setMedia(e.target.files[0]);
-Promise.all([document.fonts.load(fD(40)), document.fonts.load(fB(20)), document.fonts.load(fB(20, 700)), document.fonts.load(fA(30)), document.fonts.load(`400 20px "IBM Plex Sans Arabic"`)].map(p => p.catch(() => {}))).finally(() => render());
+Promise.all([document.fonts.load(fD(40)), document.fonts.load(fB(20)), document.fonts.load(fB(20, 700)), document.fonts.load(fA(30)), document.fonts.load(`400 20px "IBM Plex Sans Arabic"`)].map(p => p.catch(() => {}))).finally(() => { render(); if (!store.get("sana.tour", 0)) setTimeout(startTour, 400); });
 if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude/.test(location.host)) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 /* ================= Today: a personal practice companion (simple rules, no AI) ================= */
@@ -899,6 +955,388 @@ function renderSettings() {
   $("#exp").onclick = () => saveBlob(new Blob([JSON.stringify({ brand: BRAND, log: LOG, plan: PLAN, saved: new Date().toISOString() }, null, 2)], { type: "application/json" }), `sana-backup-${today()}.json`);
   $("#imp").onclick = () => { const i = document.createElement("input"); i.type = "file"; i.accept = "application/json"; i.onchange = async () => { try { const d = JSON.parse(await i.files[0].text()); if (d.brand) { BRAND = Object.assign(structuredClone(DEFAULT_BRAND), d.brand); saveBrand(); }
     if (d.log) { Object.assign(LOG, d.log); saveLog(); } if (d.plan) { Object.assign(PLAN, d.plan); savePlan(); } toast("Your data is back"); } catch { toast("That isn't a Sana file"); } }; i.click(); };
+}
+
+/* ================= Smart Create · Sana's content engine =================
+   No AI and no internet. Sana knows Tara's practice (poses, breaths, themes, her Substack posts and Listen
+   episodes) and builds a full content pack for each idea: headlines, captions per platform, carousel slides,
+   a reel script with timings, story frames, hashtags, alt text and a quality check.
+   Every "Shuffle" gives a new, different version from the same rules. */
+
+const LIB = {
+  poses: {
+    tadasana: { en: "Mountain pose", sa: "Tadasana", ar: "وضعية الجبل", themes: ["posture", "morning", "focus"],
+      cues: ["Stand with feet hip-width apart, weight even in both feet.", "Soften the knees and let the tailbone drop.", "Lift through the crown. Shoulders down and back.", "Arms by your sides, palms forward. Stay for 5 slow breaths."],
+      arCues: ["وقفوا والوزن موزّع عالرجلين.", "ارفعوا الراس لفوق ونزّلوا الكتاف.", "خمس أنفاس على مهل."],
+      mistake: "Locking the knees and holding the breath.", benefit: "It resets your posture and wakes up the whole body.", hold: "5 breaths" },
+    balasana: { en: "Child's pose", sa: "Balasana", ar: "وضعية الطفل", themes: ["rest", "back", "stress"],
+      cues: ["Knees wide, big toes touching.", "Sit back toward your heels.", "Rest your forehead down, arms long or by your sides.", "Breathe into your back for one minute."],
+      arCues: ["ركب مفتوحة، وارجعوا لورا.", "حطّوا الجبين عالأرض.", "تنفّسوا بظهركم دقيقة."],
+      mistake: "Forcing the hips down. Put a cushion under them instead.", benefit: "It releases the lower back and quiets the mind.", hold: "1 minute" },
+    catcow: { en: "Cat–cow", sa: "Marjaryasana–Bitilasana", ar: "القطة والبقرة", themes: ["back", "desk", "morning"],
+      cues: ["Hands under shoulders, knees under hips.", "Breathe in: chest forward, gaze up.", "Breathe out: round the back, chin to chest.", "Move with your breath for 6 rounds."],
+      arCues: ["إيدين تحت الكتاف.", "شهيق: الصدر لقدّام.", "زفير: دوّروا الظهر."],
+      mistake: "Moving faster than your breath.", benefit: "It wakes up the spine after hours of sitting.", hold: "6 rounds" },
+    adhomukha: { en: "Downward dog", sa: "Adho Mukha Svanasana", ar: "الكلب للأسفل", themes: ["back", "focus", "morning"],
+      cues: ["From hands and knees, lift the hips up and back.", "Bend the knees as much as you need.", "Press the floor away and let the head hang.", "Stay for 5 breaths."],
+      arCues: ["ارفعوا الورك لفوق ولورا.", "ثنوا الركب قدّ ما بدكم.", "خلّوا الراس مرتاح."],
+      mistake: "Forcing the heels to the floor.", benefit: "It lengthens the back and the backs of the legs.", hold: "5 breaths" },
+    legsup: { en: "Legs up the wall", sa: "Viparita Karani", ar: "الرجلين عالحيط", themes: ["sleep", "rest", "stress"],
+      cues: ["Sit sideways next to a wall.", "Swing your legs up as you lie back.", "Open the arms, palms up.", "Stay 3 to 5 minutes, breathing slowly."],
+      arCues: ["قعدوا جنب الحيط.", "ارفعوا الرجلين عالحيط.", "ضلّوا ٣–٥ دقايق."],
+      mistake: "Staying when the legs tingle. Bend the knees and come down.", benefit: "It helps the body slow down before sleep.", hold: "3–5 minutes" },
+    twist: { en: "Seated twist", sa: "Bharadvajasana", ar: "اللفّة عالكرسي", themes: ["desk", "back"],
+      cues: ["Sit tall on a chair, feet flat.", "Breathe in and grow tall.", "Breathe out and turn gently to the right.", "Three breaths, then the other side."],
+      arCues: ["قعدة مستقيمة عالكرسي.", "شهيق: طوّلوا.", "زفير: لفّوا على مهل."],
+      mistake: "Turning from the neck instead of the ribs.", benefit: "It eases a stiff back between meetings.", hold: "3 breaths each side" },
+    bridge: { en: "Bridge", sa: "Setu Bandhasana", ar: "وضعية الجسر", themes: ["back", "posture", "focus"],
+      cues: ["Lie on your back, knees bent, feet hip-width.", "Press into the feet and lift the hips.", "Keep the knees pointing forward.", "Hold 5 breaths, then lower slowly."],
+      arCues: ["عالظهر، والركب مثنية.", "اضغطوا عالرجلين وارفعوا الورك.", "خمس أنفاس ونزلة على مهل."],
+      mistake: "Pushing up with the neck.", benefit: "It strengthens the whole back of the body.", hold: "5 breaths" },
+    warrior2: { en: "Warrior II", sa: "Virabhadrasana II", ar: "المحارب ٢", themes: ["focus", "morning", "posture"],
+      cues: ["Step the feet wide and turn the front foot out.", "Bend the front knee over the ankle.", "Arms long, gaze over the front hand.", "Five breaths, then switch sides."],
+      arCues: ["رجلين مفتوحة.", "الركبة فوق الكاحل.", "نظرة ثابتة لقدّام."],
+      mistake: "Letting the front knee fall inward.", benefit: "It builds strength and steady focus.", hold: "5 breaths each side" }
+  },
+  breaths: {
+    even: { en: "Even breath", ar: "نفَس متوازن", p: { in: 5, hold: 0, out: 5, hold2: 0, rounds: 6 }, when: "any time you need to steady yourself", themes: ["stress", "focus"] },
+    longout: { en: "Longer exhale", ar: "زفير أطول", p: { in: 4, hold: 0, out: 6, hold2: 0, rounds: 6 }, when: "before sleep, or after a hard conversation", themes: ["stress", "sleep", "rest"] },
+    box: { en: "Box breath", ar: "نفَس المربّع", p: { in: 4, hold: 4, out: 4, hold2: 4, rounds: 4 }, when: "before something that needs focus", themes: ["focus", "desk"] },
+    b478: { en: "4-7-8 breath", ar: "نفَس ٤-٧-٨", p: { in: 4, hold: 7, out: 8, hold2: 0, rounds: 4 }, when: "to wind down at night", themes: ["sleep", "rest"] }
+  },
+  themes: {
+    posture: { en: "posture", ar: "الوقفة", tag: "#posture", pain: "slumped shoulders", poses: ["tadasana", "bridge", "warrior2"], breath: "even" },
+    back: { en: "an easier back", ar: "ظهر مرتاح", tag: "#backpain", pain: "a tight lower back", poses: ["catcow", "balasana", "bridge"], breath: "longout" },
+    stress: { en: "stress", ar: "الضغط", tag: "#stressrelief", pain: "a racing mind", poses: ["balasana", "legsup"], breath: "longout" },
+    sleep: { en: "better sleep", ar: "نوم أهدى", tag: "#sleepbetter", pain: "lying awake", poses: ["legsup", "balasana"], breath: "b478" },
+    desk: { en: "desk days", ar: "أيام المكتب", tag: "#deskyoga", pain: "a stiff neck and back after sitting", poses: ["twist", "catcow"], breath: "box" },
+    morning: { en: "slow mornings", ar: "صبحيّات هادية", tag: "#morningroutine", pain: "rushing into the day", poses: ["tadasana", "catcow", "warrior2"], breath: "even" },
+    rest: { en: "deep rest", ar: "راحة عميقة", tag: "#restisproductive", pain: "feeling tired but wired", poses: ["balasana", "legsup"], breath: "longout" },
+    focus: { en: "focus", ar: "تركيز", tag: "#focus", pain: "a scattered head", poses: ["warrior2", "tadasana"], breath: "box" }
+  },
+  articles: [{"title": "هل للحركة دين؟", "description": "تأمّلات في الحركة والنيّة والمعتقد", "url": "https://trasana.substack.com/p/994"}, {"title": "أنسجة ليست صامتة", "description": "عن الحوار المستمرّ بين الجسد والجهاز العصبي", "url": "https://trasana.substack.com/p/afb"}, {"title": "هل نتحرّك مع النَّفَس، أم نتنفّس مع الحركة؟", "description": "في اليوغا، يحتل النفس مكانة تتجاوز دوره الفسيولوجي.", "url": "https://trasana.substack.com/p/e17"}, {"title": "كيف نعود من السكون؟", "description": "من هدوء اليوغا إلى إيقاع الحياة", "url": "https://trasana.substack.com/p/c0a"}, {"title": "أنا لا أمارس اليوغا لأنني لست مرناً", "description": "", "url": "https://trasana.substack.com/p/ff6"}, {"title": "حين نتحرّك معًا", "description": "هل للحركة الجماعية أثر يتجاوز الجسد؟", "url": "https://trasana.substack.com/p/e90"}],
+  episodes: [{"title": "Return to calm", "ar": "عودة إلى الهدوء", "mins": 11, "about": "A quiet guided return to the body and the breath, in natural spoken Arabic. Headphones on, phone face down."}, {"title": "Before sleep", "ar": "قبل النوم", "mins": 10, "about": "Let the day go, one long breath out at a time."}, {"title": "Body scan", "ar": "مسح للجسم", "mins": 10, "about": "From the toes to the crown, in spoken Arabic."}, {"title": "Yoga Nidra · the star", "ar": "يوغا نيدرا", "mins": 10, "about": "Guided deep rest. Stay awake while the body sleeps."}, {"title": "Body scan · guided text", "ar": "مسح للجسم", "mins": 10, "about": "A slow English body scan to read with your eyes half closed."}, {"title": "Five slow minutes", "ar": "خمس دقايق على مهل", "mins": 5, "about": "In for four, out for six. A quiet place to start."}]
+};
+
+const TONES = {
+  calm: { hook: ["Pause here for a moment.", "Slow down with me for one minute.", "Let's take this gently.", "Nothing to fix. Just notice."], cta: ["Save this for tonight.", "Try it once today.", "Come back to it tomorrow."] },
+  warm: { hook: ["This one is for you if your day has been a lot.", "A small kindness for your body today.", "You deserve a slow minute.", "Here's something I teach every client."], cta: ["Send it to someone who needs it.", "Tell me how it felt.", "Save it for a heavy day."] },
+  direct: { hook: ["Two minutes. That's all this takes.", "Try this before your next meeting.", "Do this today. Thank me later.", "Here's the fix most people skip."], cta: ["Save it. Use it daily.", "Try it now, not later.", "Share it with your team."] },
+  playful: { hook: ["Your spine called. It wants a break.", "Plot twist: rest counts.", "Your shoulders are not earrings.", "Okay, quick experiment."], cta: ["Tag the friend who sits like this.", "Tell me your score out of 10.", "Save it before you forget."] }
+};
+const TONE_AR = { calm: ["على مهل.", "خُد نفَس.", "ولا إشي لازم يتصلّح، بس لاحظوا."], warm: ["هاي إلكم.", "جسمكم بيستاهل دقيقة هادية.", "شوي بيكفّي اليوم."], direct: ["دقيقتين وبس.", "جرّبوها هلّق.", "احفظوها واستعملوها كل يوم."], playful: ["ظهركم بدّه استراحة.", "الراحة كمان إنجاز.", "يلّا نجرّب."] };
+
+const TYPES = [
+  { id: "pose", icon: "🧘", name: "Teach a pose", sub: "Steps, cues and the common mistake", need: "pose", fmts: ["ig_carousel", "ig_reel", "ig_post", "ig_story", "yt_short", "li_post"] },
+  { id: "breath", icon: "🌬️", name: "Breath practice", sub: "A rhythm people can follow", need: "breath", fmts: ["breathe", "ig_reel", "ig_story", "ig_post"] },
+  { id: "tip", icon: "💡", name: "Quick tip", sub: "One useful thing for a theme", need: "theme", fmts: ["ig_post", "ig_carousel", "ig_story", "li_post", "fb_post"] },
+  { id: "myth", icon: "⚖️", name: "Myth vs fact", sub: "Clear up a common belief", need: "theme", fmts: ["ig_carousel", "ig_post", "li_post"] },
+  { id: "article", icon: "📝", name: "Share an article", sub: "From your Substack", need: "article", fmts: ["ig_post", "ig_story", "li_post", "fb_post"] },
+  { id: "listen", icon: "🎧", name: "Promote a meditation", sub: "From your Listen page", need: "episode", fmts: ["listen", "ig_reel", "ig_story", "ig_post"] },
+  { id: "reflect", icon: "🌙", name: "Reflection", sub: "A short thought in your voice", need: "theme", fmts: ["ig_post", "ig_story", "fb_post"] },
+  { id: "question", icon: "💬", name: "Ask your community", sub: "A question people answer", need: "theme", fmts: ["ig_story", "ig_post", "fb_post"] },
+  { id: "session", icon: "📅", name: "Announce sessions", sub: "Private or online, no phone number", need: "session", fmts: ["ig_post", "ig_story", "li_post", "fb_post"] },
+  { id: "series", icon: "🗓️", name: "5-day series", sub: "A week of posts, added to your plan", need: "theme", fmts: ["ig_carousel", "ig_post", "ig_reel"] }
+];
+const FMT_LABEL = id => { const f = FORMATS.find(x => x.id === id); return f.g === "Website" ? f.name : f.g + " " + f.name.toLowerCase(); };
+
+/* ---------- small helpers ---------- */
+const rnd = seed => { let s = (seed * 9301 + 49297) % 233280 || 7; return () => (s = (s * 9301 + 49297) % 233280) / 233280; };
+const pk = (r, a) => a[Math.floor(r() * a.length) % a.length];
+const shuffle = (r, a) => a.map(x => [r(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
+const cap1 = s => s.charAt(0).toUpperCase() + s.slice(1);
+const siteLine = () => onPreview() ? "Free on the website, link in bio." : `Free practices: ${siteLabel()}`;
+function hashtagSet(topicTags, r) {
+  const brand = BRAND.hashtags.split(/\s+/).filter(Boolean);
+  const reach = ["#yogaforbeginners", "#mindfulness", "#selfcare", "#wellbeing", "#breathe", "#yogapractice", "#jordan", "#يوغا_عمّان"];
+  const set = [...new Set([...brand.slice(0, 5), ...topicTags, ...shuffle(r, reach).slice(0, 4)])];
+  return { all: set, ig: set.slice(0, 12).join(" "), short: set.slice(0, 4).join(" "), li: set.filter(t => !/[؀-ۿ]/.test(t)).slice(0, 3).join(" ") };
+}
+
+/* ---------- the engine ---------- */
+function makePack(o) {
+  const r = rnd(o.seed || 1), tone = TONES[o.tone] || TONES.calm, arTone = TONE_AR[o.tone] || TONE_AR.calm;
+  const hook = pk(r, tone.hook), cta = pk(r, tone.cta), arHook = pk(r, arTone), sig = BRAND.signatures[0] || "";
+  let P = { type: o.type, heads: [], ar: "", small: "", body: [], slides: [], reel: [], stories: [], alt: "", tags: [], extra: {}, breath: null, pose: null };
+  const th = LIB.themes[o.theme] || LIB.themes.stress;
+
+  if (o.type === "pose") {
+    const p = LIB.poses[o.pose]; P.pose = p;
+    P.heads = shuffle(r, [`${p.en}, done right`, `How to do ${p.en.toLowerCase()} in 4 steps`, `${p.en}: ${p.hold}, big difference`, `The ${p.en.toLowerCase()} cue nobody told you`, `Try ${p.en.toLowerCase()} today`]);
+    P.ar = p.ar + " · " + p.arCues[0]; P.small = `${p.sa} · ${p.hold}`;
+    P.body = [p.benefit, p.cues.map((c, i) => `${i + 1}. ${c}`).join("\n"), `Common mistake: ${p.mistake}`, "Move gently. Skip anything that hurts."];
+    P.slides = [{ headline: P.heads[0], small: "Swipe →" }, ...p.cues.map((c, i) => ({ headline: c, small: String(i + 1) })), { headline: `Avoid: ${p.mistake.split(".")[0]}.`, small: "Common mistake" }, { headline: `${p.hold}. Then notice how you feel.`, small: cta }];
+    P.reel = [{ text: hook, sec: 3 }, { text: p.en + " · " + p.ar, sec: 3 }, ...p.cues.map(c => ({ text: c, sec: 4 })), { text: cta, sec: 3 }];
+    P.stories = [{ headline: `Can you hold ${p.en.toLowerCase()} for ${p.hold}?`, small: "Poll: Yes / Not yet" }, { headline: p.cues[0], small: "Step 1 of 4" }, { headline: "Full steps on my latest post", small: "Tap the post ↓" }];
+    P.alt = `Tara demonstrating ${p.en.toLowerCase()} (${p.sa}) on a yoga mat.`;
+    P.tags = [`#${p.sa.split(/[\s–-]/)[0].toLowerCase()}`, ...p.themes.map(t => LIB.themes[t].tag)];
+  }
+  if (o.type === "breath") {
+    const b = LIB.breaths[o.breath], p = b.p; P.breath = b;
+    const rhythm = `in ${p.in}${p.hold ? `, hold ${p.hold}` : ""}, out ${p.out}${p.hold2 ? `, hold ${p.hold2}` : ""}`;
+    P.heads = shuffle(r, [`${b.en}: ${rhythm}`, `A breath for ${b.when.split(",")[0]}`, `${p.rounds} rounds of ${b.en.toLowerCase()}`, `Breathe ${rhythm}. That's it.`]);
+    P.ar = `${b.ar} · ${arHook}`; P.small = `${cap1(rhythm)} · ${p.rounds} rounds`;
+    P.body = [`Use it ${b.when}.`, `Sit or lie down. Breathe ${rhythm}. Repeat ${p.rounds} times.`, "If you feel dizzy, go back to normal breathing."];
+    P.slides = [{ headline: P.heads[0], small: "Swipe →" }, { headline: "Sit or lie down. Soften the jaw.", small: "1" }, { headline: cap1(rhythm) + ".", small: "2" }, { headline: `Repeat ${p.rounds} times.`, small: "3" }, { headline: "Notice the quiet after.", small: cta }];
+    P.reel = [{ text: hook, sec: 3 }, { text: b.en + " · " + b.ar, sec: 3 }, { text: `In for ${p.in}…`, sec: p.in }, ...(p.hold ? [{ text: `Hold ${p.hold}…`, sec: p.hold }] : []), { text: `Out for ${p.out}…`, sec: p.out }, { text: "Again, on your own.", sec: 4 }, { text: cta, sec: 3 }];
+    P.stories = [{ headline: `Breathe with me: ${rhythm}`, small: "Hold the screen to pause" }, { headline: "How do you feel now?", small: "Slider: 😮‍💨 → 😌" }, { headline: "More breaths on the website", small: "Link sticker" }];
+    P.alt = `A glowing circle guiding a ${b.en.toLowerCase()}: ${rhythm}.`;
+    P.tags = ["#breathwork", "#breathe", ...b.themes.map(t => LIB.themes[t].tag)];
+  }
+  if (["tip", "myth", "reflect", "question", "series"].includes(o.type)) {
+    const pose = LIB.poses[pk(r, th.poses)], br = LIB.breaths[th.breath];
+    if (o.type === "tip") {
+      P.heads = shuffle(r, [`One thing for ${th.en}`, `For ${th.pain}, try this`, `${cap1(th.en)}: the 2-minute fix`, `Small habit, ${th.en}`]);
+      P.ar = `${th.ar} · ${arHook}`; P.small = `${pose.en} + ${br.en.toLowerCase()}`;
+      P.body = [`If you know ${th.pain}, this helps.`, `1. ${pose.en}: ${pose.cues[1]}\n2. ${br.en}: in ${br.p.in}, out ${br.p.out}.\n3. Notice one thing that changed.`, "Two minutes is enough."];
+      P.slides = [{ headline: P.heads[0], small: "Swipe →" }, { headline: `Start with ${pose.en.toLowerCase()}.`, small: "1" }, { headline: pose.cues[1], small: "2" }, { headline: `Then ${br.en.toLowerCase()}: in ${br.p.in}, out ${br.p.out}.`, small: "3" }, { headline: "Two minutes. Every day.", small: cta }];
+    }
+    if (o.type === "myth") {
+      const M = { posture: ["Good posture means sitting perfectly still.", "The best posture is the next one. Move often."], back: ["Rest is the only fix for back pain.", "Gentle movement often helps more than lying still."], stress: ["You have to clear your mind to meditate.", "Noticing your thoughts is the practice."], sleep: ["Yoga at night will wake you up.", "Slow poses and long exhales help you wind down."], desk: ["Stretching once a week is enough.", "Two minutes, several times a day, works better."], morning: ["You need an hour for a morning practice.", "Five minutes counts."], rest: ["Rest is lazy.", "Rest is part of training."], focus: ["Focus is about trying harder.", "Steady breath makes focus easier."] }[o.theme] || ["Yoga is only for flexible people.", "Yoga meets you where you are."];
+      P.heads = shuffle(r, [`Myth: ${M[0]}`, `Is it true that ${M[0].charAt(0).toLowerCase() + M[0].slice(1, -1)}?`, `Let's clear this up`]);
+      P.ar = `${th.ar} · خرافة ولا حقيقة؟`; P.small = `Fact: ${M[1]}`;
+      P.body = [`Myth: ${M[0]}`, `Fact: ${M[1]}`, `Try it: ${pose.en.toLowerCase()}, ${pose.hold}.`];
+      P.slides = [{ headline: "Myth or fact?", small: "Swipe →" }, { headline: `Myth: ${M[0]}`, small: "1" }, { headline: `Fact: ${M[1]}`, small: "2" }, { headline: `Try ${pose.en.toLowerCase()}, ${pose.hold}.`, small: cta }];
+    }
+    if (o.type === "reflect") {
+      const lines = { posture: "How we stand is how we meet the day.", back: "The back carries what we don't say.", stress: "The breath is always here. It waits for us.", sleep: "Rest is not something you earn.", desk: "Your body was not made to sit still for eight hours.", morning: "The first minutes set the tone.", rest: "Doing less is also a practice.", focus: "Attention is a kind of love." };
+      const own = (o.text || "").trim();
+      P.heads = shuffle(r, [own || lines[o.theme] || lines.stress, `A thought on ${th.en}`, lines[o.theme] || lines.stress]);
+      P.ar = `${pk(r, arTone)}`; P.small = "— Tara";
+      P.body = [own || lines[o.theme], `Today, notice ${th.pain === "lying awake" ? "how you get ready for sleep" : "your breath once an hour"}.`];
+      P.slides = [{ headline: P.heads[0], small: "—" }, { headline: "Notice. Don't fix.", small: cta }];
+    }
+    if (o.type === "question") {
+      const qs = { posture: "Where do you hold tension most?", back: "When does your back hurt most?", stress: "What helps you calm down fastest?", sleep: "What's your last hour before bed like?", desk: "How many hours do you sit a day?", morning: "What's the first thing you do in the morning?", rest: "When did you last really rest?", focus: "What pulls your focus most?" };
+      const q = qs[o.theme] || qs.stress;
+      P.heads = shuffle(r, [q, `Quick question: ${q.charAt(0).toLowerCase() + q.slice(1)}`, `Tell me: ${q.charAt(0).toLowerCase() + q.slice(1)}`]);
+      P.ar = "احكولي بالتعليقات."; P.small = "Answer in the comments";
+      P.body = [`I read every answer. Your replies shape what I share next about ${th.en}.`];
+      P.stories = [{ headline: q, small: "Question sticker" }, { headline: "Thank you for the answers", small: "Share 3 replies" }, { headline: "Here's what I'll share next", small: "Teaser" }];
+    }
+    if (o.type === "series") {
+      const days = [pose, LIB.poses[th.poses[(th.poses.indexOf(o.pose) + 1) % th.poses.length]] || pose, br, LIB.poses[pk(r, th.poses)], br];
+      P.heads = [`5 days of ${th.en}`]; P.ar = `٥ أيام · ${th.ar}`; P.small = "Day 1 starts today";
+      P.extra.days = days.map((d, i) => d.cues ? { day: i + 1, title: `Day ${i + 1}: ${d.en}`, how: d.cues.slice(0, 2).join(" "), fmt: i % 2 ? "ig_reel" : "ig_carousel" } : { day: i + 1, title: `Day ${i + 1}: ${d.en}`, how: `In ${d.p.in}, out ${d.p.out}, ${d.p.rounds} rounds.`, fmt: "breathe" });
+      P.body = [`Five days, a few minutes each. For ${th.pain}.`, P.extra.days.map(d => d.title).join("\n"), "Follow along and save the series."];
+      P.slides = [{ headline: P.heads[0], small: "Swipe →" }, ...P.extra.days.map(d => ({ headline: d.title, small: String(d.day) })), { headline: "Start today. Day 1 is up.", small: cta }];
+    }
+    P.reel = P.reel.length ? P.reel : [{ text: hook, sec: 3 }, ...P.slides.slice(1).map(s => ({ text: s.headline, sec: 4 }))];
+    if (!P.stories.length) P.stories = [{ headline: P.heads[0], small: "New post" }, { headline: P.slides[1] ? P.slides[1].headline : P.small, small: "Tap to read" }, { headline: `Does this help with ${th.en}?`, small: "Poll: Yes / Tell me more" }];
+    P.alt = `Text card in tra.sana colours: "${P.heads[0]}".`;
+    P.tags = [th.tag, ...th.poses.slice(0, 2).map(x => "#" + LIB.poses[x].sa.split(/[\s–-]/)[0].toLowerCase())];
+  }
+  if (o.type === "article") {
+    const a = LIB.articles[o.article] || LIB.articles[0] || { title: "My latest article", description: "", url: "" };
+    P.heads = shuffle(r, [a.title, `New on Substack: ${a.title}`, `I wrote about this: ${a.title}`]);
+    P.ar = isAr(a.title) ? a.title : arHook; P.small = "New on Substack · link in bio";
+    P.body = [a.description || "A new piece on the body and breath.", "Read it on Substack, link in bio.", a.url || ""];
+    P.slides = [{ headline: a.title, small: "New article" }, { headline: a.description || "A short read on the body.", small: "Read on Substack" }];
+    P.stories = [{ headline: a.title, small: "Link sticker → Substack" }, { headline: "Have you felt this?", small: "Poll: Yes / Not yet" }];
+    P.reel = [{ text: hook, sec: 3 }, { text: a.title, sec: 5 }, { text: "Read it on Substack. Link in bio.", sec: 4 }];
+    P.alt = `Cover for the article "${a.title}".`; P.tags = ["#substack", "#writing", "#bodyandmind"];
+  }
+  if (o.type === "listen") {
+    const e = LIB.episodes[o.episode] || LIB.episodes[0] || { title: "Return to calm", ar: "", mins: 11, about: "" };
+    P.heads = shuffle(r, [`New on Listen: ${e.title}`, `${e.mins} minutes to ${pk(r, ["come back to yourself", "slow down", "rest"])}`, `Press play: ${e.title}`]);
+    P.ar = e.ar || arHook; P.small = `${e.mins} min · free, no sign-up`;
+    P.body = [e.about || "A guided rest in spoken Arabic and simple English.", `Find it on Listen: ${onPreview() ? "link in bio" : siteLabel()}.`, "Headphones help."];
+    P.slides = [{ headline: e.title, small: `${e.mins} min` }, { headline: "Lie down. Press play. That's all.", small: cta }];
+    P.reel = [{ text: hook, sec: 3 }, { text: e.title + (e.ar ? " · " + e.ar : ""), sec: 4 }, { text: `${e.mins} minutes, free.`, sec: 3 }, { text: "On the Listen page. Link in bio.", sec: 4 }];
+    P.stories = [{ headline: `New: ${e.title}`, small: "Link sticker → Listen" }, { headline: "When do you listen best?", small: "Poll: Morning / Night" }];
+    P.alt = `Cover of the guided meditation "${e.title}".`; P.tags = ["#meditation", "#guidedmeditation", "#التأمل"];
+  }
+  if (o.type === "session") {
+    const what = o.what || "Private sessions", when = o.when || "New spots this month", where = o.where || "At your home or online";
+    P.heads = shuffle(r, [`${what}: ${when.toLowerCase()}`, `${what}, made for your body`, `Now booking: ${what.toLowerCase()}`]);
+    P.ar = "جلسات خاصّة · راسلوني"; P.small = `${where} · DM to book`;
+    P.body = [`${what}. ${when}. ${where}.`, "Movement, breath and rest, shaped around you, with a plan that follows you home.", "Send me a message to book. Spots are limited."];
+    P.slides = [{ headline: what, small: when }, { headline: "Movement, breath and rest, shaped around you.", small: where }, { headline: "Message me to book.", small: "DM" }];
+    P.stories = [{ headline: what, small: when }, { headline: "Questions about sessions?", small: "Question sticker" }, { headline: "DM me to book", small: "Message button" }];
+    P.reel = [{ text: hook, sec: 3 }, { text: what, sec: 3 }, { text: where, sec: 3 }, { text: "DM to book.", sec: 3 }];
+    P.alt = `Announcement card: ${what}, ${when}.`; P.tags = ["#privateyoga", "#yogateacher", "#amman"];
+  }
+
+  /* captions, built per platform from the same pieces */
+  const long = o.length === "long", short = o.length === "short", head = P.heads[0];
+  const enBody = short ? P.body.slice(0, 1) : long ? P.body : P.body.slice(0, 2);
+  const lang = o.lang || "both", arPart = lang === "en" ? "" : `\n\n${P.ar}${lang === "ar" ? "\n" + arHook : ""}`;
+  const tg = hashtagSet(P.tags, r);
+  const igCap = `${hook}\n\n${head}\n${enBody.join("\n\n")}${arPart}\n\n${cta}\n${sig}\n.\n${tg.ig}`;
+  const fbCap = `${hook}\n\n${head}\n\n${enBody.join("\n\n")}${arPart}\n\n${cta}\n${siteLine()}`;
+  const liCap = `${head}\n\n${P.body.filter(Boolean).join("\n\n")}\n\nA small practice I share with private clients. It takes minutes and it works best before the hard part of the day.\n\n${siteLine()}\n\n${tg.li}`;
+  const ytTitle = (head.length > 90 ? head.slice(0, 88) + "…" : head);
+  const ytDesc = `${P.body.filter(Boolean).join("\n\n")}${arPart}\n\n${P.reel.length ? "Chapters:\n" + (() => { let t = 0; return P.reel.slice(0, 6).map(l => { const s = `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")} ${l.text}`; t += l.sec; return s; }).join("\n"); })() + "\n\n" : ""}${siteLine()}\nInstagram: ${BRAND.handle}\n\n${tg.short}`;
+  P.cap = { ig: igCap, fb: fbCap, li: liCap, yt: `TITLE:\n${ytTitle}\n\nDESCRIPTION:\n${ytDesc}`, site: `For the Listen page:\nTitle: ${head}\nArabic line: ${P.ar}\nAbout: ${P.body[0]}\n\nFor Instagram:\n${igCap}` };
+  P.hashtags = tg; P.hook = hook; P.cta = cta; P.src = { ...o, pack: null };
+  P.checks = [
+    [igCap.length <= 2200, `Instagram caption: ${igCap.length} / 2,200 characters`],
+    [tg.all.slice(0, 12).length <= 30, `Hashtags: ${tg.all.slice(0, 12).length} (Instagram allows up to 30)`],
+    [hook.length <= 80, `Opening line is short (${hook.length} characters), so it shows before "more"`],
+    [liCap.length <= 3000, `LinkedIn post: ${liCap.length} / 3,000 characters`],
+    [ytTitle.length <= 100, `YouTube title: ${ytTitle.length} / 100 characters`],
+    [!/\+?\d[\d\s-]{7,}/.test(igCap + fbCap + liCap), "No phone number anywhere"],
+    [true, "Alt text ready for accessibility"]
+  ];
+  return P;
+}
+
+/* ---------- Smart Create screens ---------- */
+let SC = null; // { step, type, pose, breath, theme, article, episode, what, when, where, text, fmts, tone, lang, length, seed, pack, view }
+function openStudio(preset) { SC = Object.assign({ step: 0, type: null, pose: "tadasana", breath: "longout", theme: "stress", article: 0, episode: 0, what: "Private sessions", when: "New spots this month", where: "At your home or online", text: "", tone: "calm", lang: "both", length: "medium", seed: 1 + Math.floor(Math.random() * 999), pack: null, view: "heads" }, preset || {}); tab = "make"; $$(".tabs button").forEach(b => b.setAttribute("aria-current", b.dataset.tab === "make")); renderStudio(); window.scrollTo(0, 0); }
+function closeStudio() { SC = null; render(); }
+function chip(attr, val, label, on) { return `<button class="chip" ${attr}="${esc(val)}" aria-pressed="${on}">${label}</button>`; }
+function renderStudio() {
+  const t = TYPES.find(x => x.id === SC.type);
+  if (SC.pack) return renderPack();
+  const stepper = `<div class="stepper">${["What", "About", "Voice"].map((n, i) => `<span class="${i === SC.step ? "on" : i < SC.step ? "done" : ""}">${i + 1}. ${n}</span>`).join("")}</div>`;
+  let body = "";
+  if (SC.step === 0) body = `<h1 class="h1">What do you want to share?</h1><p class="sub">Pick an idea. Sana writes the words, plans the slides and the reel, and sets the design. You change anything you like.</p>
+    <div class="types">${TYPES.map(x => `<button class="type" data-type="${x.id}" aria-pressed="${SC.type === x.id}"><span class="ti">${x.icon}</span><b>${x.name}</b><small>${x.sub}</small></button>`).join("")}</div>`;
+  if (SC.step === 1) {
+    body = `<h1 class="h1">${t.name}: about what?</h1>`;
+    if (t.need === "pose") body += `<div class="chips wrap">${Object.entries(LIB.poses).map(([k, p]) => chip("data-pose", k, `${p.en} <small dir="rtl">${p.ar}</small>`, SC.pose === k)).join("")}</div>`;
+    if (t.need === "breath") body += `<div class="chips wrap">${Object.entries(LIB.breaths).map(([k, b]) => chip("data-breath", k, `${b.en} <small>${b.p.in}${b.p.hold ? "-" + b.p.hold : ""}-${b.p.out}${b.p.hold2 ? "-" + b.p.hold2 : ""}</small>`, SC.breath === k)).join("")}</div>`;
+    if (t.need === "theme") body += `<div class="chips wrap">${Object.entries(LIB.themes).map(([k, x]) => chip("data-theme", k, `${cap1(x.en)} <small dir="rtl">${x.ar}</small>`, SC.theme === k)).join("")}</div>${t.id === "reflect" ? `<label class="f" style="margin-top:12px"><span>Your own words <small>optional, Sana uses them as the headline</small></span><textarea data-sc="text">${esc(SC.text)}</textarea></label>` : ""}`;
+    if (t.need === "article") body += LIB.articles.length ? `<div class="list">${LIB.articles.map((a, i) => `<button class="li" data-article="${i}" aria-pressed="${SC.article === i}"><b dir="auto">${esc(a.title)}</b><small dir="auto">${esc(a.description || "")}</small></button>`).join("")}</div>` : `<p class="note">No articles saved yet.</p>`;
+    if (t.need === "episode") body += `<div class="list">${LIB.episodes.map((e, i) => `<button class="li" data-episode="${i}" aria-pressed="${SC.episode === i}"><b>${esc(e.title)}</b><small dir="auto">${esc(e.ar || "")} · ${e.mins} min</small></button>`).join("")}</div>`;
+    if (t.need === "session") body += `${["what", "when", "where"].map(k => `<label class="f"><span>${{ what: "What", when: "When", where: "Where" }[k]}</span><input type="text" data-sc="${k}" value="${esc(SC[k])}"></label>`).join("")}<p class="note">People book by message. Sana never adds a phone number.</p>`;
+  }
+  if (SC.step === 2) body = `<h1 class="h1">How should it sound?</h1>
+    <p class="grp">Tone</p><div class="chips wrap">${[["calm", "Calm"], ["warm", "Warm"], ["direct", "Direct"], ["playful", "Playful"]].map(([v, n]) => chip("data-tone", v, n, SC.tone === v)).join("")}</div>
+    <p class="grp">Language</p><div class="seg">${[["both", "English + Arabic"], ["en", "English"], ["ar", "Arabic first"]].map(([v, n]) => `<button data-lang="${v}" aria-pressed="${SC.lang === v}">${n}</button>`).join("")}</div>
+    <p class="grp">Caption length</p><div class="seg">${[["short", "Short"], ["medium", "Medium"], ["long", "Long"]].map(([v, n]) => `<button data-len="${v}" aria-pressed="${SC.length === v}">${n}</button>`).join("")}</div>`;
+  $("#app").innerHTML = `<button class="back" id="scBack">‹ ${SC.step ? "Back" : "Make"}</button><p class="eyebrow">Smart create</p>${stepper}${body}
+    <div class="sc-foot"><button class="btn wide" id="scNext" ${SC.step === 0 && !SC.type ? "disabled" : ""}>${SC.step === 2 ? "Create my content pack" : "Next"}</button></div>`;
+  $("#scBack").onclick = () => { if (SC.step) { SC.step--; renderStudio(); } else closeStudio(); };
+  $("#scNext").onclick = () => { if (SC.step < 2) { SC.step++; renderStudio(); window.scrollTo(0, 0); } else buildPack(); };
+  $$("[data-type]").forEach(b => b.onclick = () => { SC.type = b.dataset.type; SC.step = 1; renderStudio(); window.scrollTo(0, 0); });
+  ["pose", "breath", "theme", "tone"].forEach(k => $$(`[data-${k}]`).forEach(b => b.onclick = () => { SC[k] = b.dataset[k]; renderStudio(); }));
+  $$("[data-article]").forEach(b => b.onclick = () => { SC.article = +b.dataset.article; renderStudio(); });
+  $$("[data-episode]").forEach(b => b.onclick = () => { SC.episode = +b.dataset.episode; renderStudio(); });
+  $$("[data-lang]").forEach(b => b.onclick = () => { SC.lang = b.dataset.lang; renderStudio(); });
+  $$("[data-len]").forEach(b => b.onclick = () => { SC.length = b.dataset.len; renderStudio(); });
+  $$("[data-sc]").forEach(i => i.oninput = () => { SC[i.dataset.sc] = i.value; });
+}
+function buildPack() { SC.pack = makePack(SC); renderPack(); window.scrollTo(0, 0); }
+const VIEWS = [["heads", "Headlines"], ["cap", "Captions"], ["slides", "Carousel"], ["reel", "Reel script"], ["stories", "Stories"], ["tags", "Hashtags"], ["check", "Check"]];
+function renderPack() {
+  const P = SC.pack, t = TYPES.find(x => x.id === SC.type), v = SC.view;
+  const copyBtn = (txt, label = "Copy") => `<button class="btn soft sm" data-copy="${esc(txt)}">${label}</button>`;
+  let inner = "";
+  if (v === "heads") inner = `<p class="note">Pick the one you like. It goes on the design.</p><div class="list">${P.heads.map((h, i) => `<button class="li" data-head="${i}" aria-pressed="${i === 0}"><b dir="auto">${esc(h)}</b></button>`).join("")}</div>
+    <div class="kv"><span>Arabic line</span><p dir="rtl">${esc(P.ar)}</p></div><div class="kv"><span>Small words</span><p>${esc(P.small)}</p></div><div class="kv"><span>Opening line</span><p>${esc(P.hook)}</p></div><div class="kv"><span>Alt text</span><p>${esc(P.alt)}</p>${copyBtn(P.alt)}</div>`;
+  if (v === "cap") inner = [["ig", "Instagram"], ["fb", "Facebook"], ["li", "LinkedIn"], ["yt", "YouTube"]].map(([k, n]) => `<div class="capcard"><div class="row" style="justify-content:space-between"><b>${n}</b>${copyBtn(P.cap[k], "Copy " + n)}</div><div class="cap" dir="auto">${esc(P.cap[k])}</div></div>`).join("");
+  if (v === "slides") inner = `<ol class="plan-list">${P.slides.map((s, i) => `<li><b>${i === 0 ? "Cover" : i === P.slides.length - 1 ? "Last" : "Slide " + (i + 1)}</b><p dir="auto">${esc(s.headline)}</p><small>${esc(s.small)}</small></li>`).join("")}</ol>`;
+  if (v === "reel") { let tt = 0; inner = `<p class="note">Film yourself or use any clip. Sana puts these captions on it, timed.</p><ol class="plan-list">${P.reel.map(l => { const s = `<li><b>${Math.floor(tt / 60)}:${String(tt % 60).padStart(2, "0")}</b><p dir="auto">${esc(l.text)}</p><small>${l.sec} sec on screen</small></li>`; tt += l.sec; return s; }).join("")}</ol><p class="note">Total ${tt} seconds.</p>`; }
+  if (v === "stories") inner = `<ol class="plan-list">${P.stories.map((s, i) => `<li><b>Frame ${i + 1}</b><p dir="auto">${esc(s.headline)}</p><small>${esc(s.small)}</small></li>`).join("")}</ol>`;
+  if (v === "tags") inner = `<div class="cap">${esc(P.hashtags.ig)}</div><div class="row" style="margin-top:8px">${copyBtn(P.hashtags.ig, "Copy hashtags")}</div><p class="note">${P.hashtags.all.slice(0, 12).length} tags: your brand tags, topic tags, and a few for reach.</p>`;
+  if (v === "check") inner = `<ul class="checks">${P.checks.map(([ok, t]) => `<li class="${ok ? "ok" : "warn"}"><span>${ok ? "✓" : "!"}</span>${esc(t)}</li>`).join("")}</ul>`;
+  const series = P.extra.days ? `<section class="panel"><h3>Your 5 days</h3><ol class="plan-list">${P.extra.days.map(d => `<li><b>Day ${d.day}</b><p>${esc(d.title)}</p><small>${esc(d.how)}</small></li>`).join("")}</ol><button class="btn sm" id="toPlan">Add the 5 days to my plan</button></section>` : "";
+  $("#app").innerHTML = `<button class="back" id="scBack">‹ Change the idea</button><p class="eyebrow">Your content pack · ${esc(t.name)}</p>
+    <h1 class="h1" dir="auto">${esc(P.heads[0])}</h1>
+    <div class="row" style="margin:-6px 0 14px"><button class="btn soft sm" id="shuf">↻ Shuffle: new version</button><span class="note">Version ${SC.seed % 1000}</span></div>
+    <section class="panel"><h3>Design it</h3><p class="note">Opens the editor with everything filled in. Add your photo or video, then download.</p><div class="fgrid">${t.fmts.map(id => `<button class="ftile" data-design="${id}"><b>${FMT_LABEL(id)}</b><small>${FORMATS.find(f => f.id === id).w}×${FORMATS.find(f => f.id === id).h}</small></button>`).join("")}</div></section>
+    ${series}
+    <div class="tabsrow">${VIEWS.map(([id, n]) => `<button data-view="${id}" aria-pressed="${v === id}">${n}</button>`).join("")}</div>
+    <section class="panel">${inner}</section>`;
+  $("#scBack").onclick = () => { SC.pack = null; SC.step = 2; renderStudio(); };
+  $("#shuf").onclick = () => { SC.seed += 97; buildPack(); };
+  $$("[data-view]").forEach(b => b.onclick = () => { SC.view = b.dataset.view; renderPack(); });
+  $$("[data-copy]").forEach(b => b.onclick = () => copy(b.dataset.copy));
+  $$("[data-head]").forEach(b => b.onclick = () => { const i = +b.dataset.head; const h = P.heads.splice(i, 1)[0]; P.heads.unshift(h); P.slides[0] && (P.slides[0].headline = h); renderPack(); });
+  $$("[data-design]").forEach(b => b.onclick = () => designFrom(b.dataset.design));
+  $("#toPlan") && ($("#toPlan").onclick = () => addSeriesToPlan(P));
+}
+function designFrom(fmt) {
+  const P = SC.pack, f = FORMATS.find(x => x.id === fmt);
+  const keepMedia = S.media; S = fresh(); S.media = keepMedia; S.fmt = fmt; S.slide = 0; S.pack = P;
+  S.headline = P.heads[0]; S.ar = P.ar; S.small = P.small; S.body = P.body[0] || "";
+  if (f.k === "carousel") S.slides = P.slides.slice(0, 10).map(s => ({ ...s }));
+  if (f.k === "video") { S.lines = P.reel.map(l => ({ ...l })); S.dur = P.reel.reduce((a, l) => a + l.sec, 0); }
+  if (fmt === "ig_story") { S.headline = P.stories[0].headline; S.small = P.stories[0].small; }
+  if (f.k === "breathe" && P.breath) S.pattern = { name: P.breath.en, ar: P.breath.ar, ...P.breath.p };
+  S.style = { pose: "paper", breath: "clay", tip: "paper", myth: "clay", article: "paper", listen: "night", reflect: "night", question: "clay", session: "clay", series: "paper" }[SC.type] || "paper";
+  if (f.k === "video" && S.style === "paper") S.style = "night";
+  S.dur = S.dur || f.dur || 15;
+  SC = null; tab = "make"; renderEditor(); window.scrollTo(0, 0);
+}
+function addSeriesToPlan(P) {
+  const key = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const d = new Date(); let added = 0;
+  for (let i = 0; i < 21 && added < P.extra.days.length; i++) { const day = new Date(d); day.setDate(d.getDate() + i); if (!SERIES[day.getDay()]) continue; const k = key(day); if ((PLAN[k] || {}).idea) continue; PLAN[k] = { idea: P.extra.days[added].title + " — " + P.extra.days[added].how, status: "idea" }; added++; }
+  savePlan(); toast(`Added ${added} days to your plan`);
+}
+
+/* ================= Welcome tour (first open) + Learn (always there) ================= */
+const TOUR = [
+  { t: "Welcome, Tara", ar: "أهلا تارا", d: "Sana is your studio. It turns your practice into posts, reels and stories in your own brand. It works on your phone, even with no internet, and nothing leaves your phone until you share it." },
+  { sel: '[data-tab="today"]', t: "Today", ar: "اليوم", d: "Start here each day. Tap how you feel and how much time you have. Sana suggests a breath, today's post and one question for your notebook." },
+  { sel: '[data-tab="make"]', t: "Make, with Smart create", ar: "اعملي", d: "Pick an idea, like Teach a pose or Breath practice. Sana writes the headlines, captions for every platform, the carousel, the reel script and the hashtags. Then it designs it." },
+  { sel: '[data-tab="plan"]', t: "Plan", ar: "الخطة", d: "Four posts a week: Monday, Wednesday, Friday, Saturday. Write the idea, tap Make, and tick it off when it's posted." },
+  { sel: '[data-tab="web"]', t: "Website", ar: "الموقع", d: "Put a new meditation or breathing rhythm on your website yourself, in four short steps." },
+  { sel: '[data-tab="settings"]', t: "Settings", ar: "الإعدادات", d: "Your brand: colours, fonts, logo and signature lines. And Save my data, once a month, so nothing is ever lost." },
+  { sel: "#learnBtn", t: "Learn, any time", ar: "تعلّمي", d: "Stuck? Tap here. Short how-tos for everything, with a Show me button that takes you to the right place." },
+  { t: "You're ready", ar: "جاهزة", d: "Let's make your first post together. It takes about two minutes.", last: true }
+];
+let tourI = 0;
+function startTour() { tourI = 0; showTour(); }
+function endTour(go) { $("#tour")?.remove(); store.set("sana.tour", 1); if (go) openStudio(); }
+function showTour() {
+  $("#tour")?.remove();
+  const s = TOUR[tourI], el = s.sel && $(s.sel), r = el && el.getBoundingClientRect();
+  const d = document.createElement("div"); d.id = "tour"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", "Welcome tour");
+  const ring = r ? `<div class="t-ring" style="left:${r.left - 6}px;top:${r.top - 6}px;width:${r.width + 12}px;height:${r.height + 12}px"></div>` : `<div class="t-dim"></div>`;
+  const below = r && r.top < innerHeight / 2;
+  d.innerHTML = `${ring}<div class="t-card ${r ? (below ? "below" : "above") : "mid"}" style="${r ? (below ? `top:${r.bottom + 18}px` : `bottom:${innerHeight - r.top + 18}px`) : ""}">
+    <p class="t-step">${tourI + 1} of ${TOUR.length}</p><h2>${s.t} <span dir="rtl">${s.ar}</span></h2><p>${s.d}</p>
+    <div class="t-dots">${TOUR.map((_, i) => `<i class="${i === tourI ? "on" : ""}"></i>`).join("")}</div>
+    <div class="row t-btns">${s.last ? `<button class="btn soft sm" id="tSkip">Later</button><button class="btn" id="tGo">Make my first post</button>` : `<button class="btn soft sm" id="tSkip">Skip tour</button>${tourI ? `<button class="btn soft sm" id="tBack">Back</button>` : ""}<button class="btn" id="tNext">Next</button>`}</div></div>`;
+  document.body.appendChild(d);
+  $("#tSkip").onclick = () => endTour(false);
+  $("#tNext") && ($("#tNext").onclick = () => { tourI++; showTour(); });
+  $("#tBack") && ($("#tBack").onclick = () => { tourI--; showTour(); });
+  $("#tGo") && ($("#tGo").onclick = () => endTour(true));
+  ($("#tNext") || $("#tGo")).focus();
+}
+addEventListener("keydown", e => { if (!$("#tour")) return; if (e.key === "Escape") endTour(false); if (e.key === "ArrowRight" && tourI < TOUR.length - 1) { tourI++; showTour(); } if (e.key === "ArrowLeft" && tourI) { tourI--; showTour(); } });
+addEventListener("resize", () => { if ($("#tour")) showTour(); });
+
+const LEARN = [
+  { cat: "Getting started", items: [
+    { q: "Install Sana on my phone", steps: ["Open oshakkman.github.io/Sana-by-OOS-Digital-Studio in Safari (Chrome on Android).", "Tap Share, then Add to Home Screen. On Android: the ⋮ menu, then Install app.", "Open it once from the new icon while online. From then on it works with no internet."] },
+    { q: "What Sana does, in one minute", steps: ["Today: check in and get a suggestion.", "Make: Smart create writes and designs your content.", "Plan: four posts a week.", "Website: add new items to your site.", "Settings: your brand and your data."], show: () => startTour(), showLabel: "Replay the welcome tour" } ] },
+  { cat: "Create content", items: [
+    { q: "Make a post from an idea (Smart create)", steps: ["Make → Smart create.", "Pick what you want to share, then what it's about.", "Pick a tone, a language and a caption length.", "Read the pack: headlines, captions, carousel, reel script, stories, hashtags.", "Tap a format under Design it."], show: () => openStudio() },
+    { q: "Get a different version", steps: ["In your content pack, tap Shuffle.", "Every shuffle gives new headlines, hooks and hashtags from the same idea.", "Tap a headline to make it the main one."] },
+    { q: "Teach a pose as a carousel", steps: ["Smart create → Teach a pose.", "Pick the pose.", "Design it → Instagram carousel.", "Each step becomes a slide. Download all slides at once."], show: () => openStudio({ type: "pose", step: 1 }) },
+    { q: "Plan a 5-day series", steps: ["Smart create → 5-day series.", "Pick a theme, like Desk days.", "Tap Add the 5 days to my plan. They land on your next posting days."], show: () => openStudio({ type: "series", step: 1 }) },
+    { q: "Announce private sessions", steps: ["Smart create → Announce sessions.", "Write what, when and where.", "People book by message. Sana never adds a phone number."], show: () => openStudio({ type: "session", step: 1 }) } ] },
+  { cat: "Edit and design", items: [
+    { q: "Add my photo or video", steps: ["Open any format in Make.", "Tap the dotted box in step 1, or drop a file on it.", "Your file stays on your phone. Nothing is uploaded."], show: () => { setTab("make"); flash("#app .fgrid"); } },
+    { q: "Change the colours and layout", steps: ["In the editor, step 2 Look: Paper, Clay or Night.", "Pick cover art, or add your own photo.", "Add or hide your signature line."] },
+    { q: "Make a reel with captions", steps: ["Smart create gives a timed reel script.", "Design it → Instagram reel. Add your video or a voice recording.", "Play the preview, then Download video. It takes as long as the video."] },
+    { q: "Change my brand", steps: ["Settings → My brand.", "Colours, fonts, logo, signature lines, hooks and hashtags.", "Sana uses them in every design and caption."], show: () => { setTab("settings"); flash('[data-go="brand"]'); } } ] },
+  { cat: "Plan and website", items: [
+    { q: "Use the weekly plan", steps: ["Plan shows the week. Posting days are Monday, Wednesday, Friday and Saturday.", "Write the idea. Tap Make to design it.", "Tick Made, then Posted."], show: () => setTab("plan") },
+    { q: "Add a meditation to my website", steps: ["Make → Listen episode, or Smart create → Promote a meditation.", "Website tab → Open my edit page. Sign in with GitHub.", "Listen → Add episode. Fill in, then Publish. It shows in about a minute."], show: () => setTab("web") } ] },
+  { cat: "Your data", items: [
+    { q: "Back up my notes and plans", steps: ["Settings → Save my data. A small file downloads.", "Keep it in iCloud or Files.", "On a new phone: Settings → Load a saved copy."], show: () => { setTab("settings"); flash("#exp"); } },
+    { q: "Does Sana need the internet or AI?", steps: ["No. Sana runs on your phone, even offline.", "It uses your brand kit and simple rules, not AI.", "Nothing leaves your phone until you post or share it."] } ] }
+];
+function flash(sel) { setTimeout(() => { const el = $(sel); if (!el) return; el.scrollIntoView({ block: "center", behavior: "smooth" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 2400); }, 120); }
+function renderLearn(q = "") {
+  stopPreview(); cancelAnimationFrame(raf);
+  const ql = q.trim().toLowerCase();
+  const cats = LEARN.map(c => ({ ...c, items: c.items.filter(it => !ql || (it.q + " " + it.steps.join(" ")).toLowerCase().includes(ql)) })).filter(c => c.items.length);
+  let n = 0;
+  $("#app").innerHTML = `<p class="eyebrow">Learn</p><h1 class="h1">How can I help?</h1><p class="sub">Short how-tos for everything in Sana. Tap one to open it.</p>
+    <input type="search" id="lq" placeholder="Search, for example: reel, backup, carousel" value="${esc(q)}" aria-label="Search the how-tos">
+    <button class="panel link" id="replay" style="margin:14px 0;width:100%;text-align:left"><h3>▶ Replay the welcome tour</h3><p class="note">A 1-minute walk through every part of Sana.</p></button>
+    ${cats.map(c => `<p class="grp">${c.cat}</p>${c.items.map(it => { const id = n++; return `<details class="learn"><summary>${esc(it.q)}</summary><ol>${it.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>${it.show ? `<button class="btn sm" data-show="${c.cat}|${it.q}">${it.showLabel || "Show me"}</button>` : ""}</details>`; }).join("")}`).join("") || `<p class="note">Nothing found. Try another word, or ask OOS on WhatsApp.</p>`}`;
+  const lq = $("#lq"); lq.oninput = () => { const pos = lq.selectionStart; renderLearn(lq.value); const n2 = $("#lq"); n2.focus(); n2.setSelectionRange(pos, pos); };
+  $("#replay").onclick = () => startTour();
+  $$("[data-show]").forEach(b => b.onclick = () => { const [c, qq] = b.dataset.show.split("|"); const it = LEARN.find(x => x.cat === c).items.find(x => x.q === qq); it.show(); });
 }
 
 </script>
