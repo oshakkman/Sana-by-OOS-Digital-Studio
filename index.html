@@ -1056,7 +1056,7 @@ const LIB = {
     focus: { en: "focus", ar: "تركيز", tag: "#focus", pain: "a scattered head", poses: ["warrior2", "tadasana"], breath: "box" }
   },
   articles: [{"title": "هل للحركة دين؟", "description": "تأمّلات في الحركة والنيّة والمعتقد", "url": "https://trasana.substack.com/p/994"}, {"title": "أنسجة ليست صامتة", "description": "عن الحوار المستمرّ بين الجسد والجهاز العصبي", "url": "https://trasana.substack.com/p/afb"}, {"title": "هل نتحرّك مع النَّفَس، أم نتنفّس مع الحركة؟", "description": "في اليوغا، يحتل النفس مكانة تتجاوز دوره الفسيولوجي.", "url": "https://trasana.substack.com/p/e17"}, {"title": "كيف نعود من السكون؟", "description": "من هدوء اليوغا إلى إيقاع الحياة", "url": "https://trasana.substack.com/p/c0a"}, {"title": "أنا لا أمارس اليوغا لأنني لست مرناً", "description": "", "url": "https://trasana.substack.com/p/ff6"}, {"title": "حين نتحرّك معًا", "description": "هل للحركة الجماعية أثر يتجاوز الجسد؟", "url": "https://trasana.substack.com/p/e90"}],
-  episodes: [{"title": "Return to calm", "ar": "عودة إلى الهدوء", "mins": 11, "about": "A quiet guided return to the body and the breath, in natural spoken Arabic. Headphones on, phone face down."}, {"title": "Before sleep", "ar": "قبل النوم", "mins": 10, "about": "Let the day go, one long breath out at a time."}, {"title": "Body scan", "ar": "مسح للجسم", "mins": 10, "about": "From the toes to the crown, in spoken Arabic."}, {"title": "Yoga Nidra · the star", "ar": "يوغا نيدرا", "mins": 10, "about": "Guided deep rest. Stay awake while the body sleeps."}, {"title": "Body scan · guided text", "ar": "مسح للجسم", "mins": 10, "about": "A slow English body scan to read with your eyes half closed."}, {"title": "Five slow minutes", "ar": "خمس دقايق على مهل", "mins": 5, "about": "In for four, out for six. A quiet place to start."}]
+  episodes: [{"title": "Return to calm", "ar": "عودة إلى الهدوء", "mins": 11, "about": "A quiet guided return to the body and the breath, in natural spoken Arabic. Headphones on, phone face down.", "art": "moon"}, {"title": "Before sleep", "ar": "قبل النوم", "mins": 10, "about": "Let the day go, one long breath out at a time.", "art": "night"}, {"title": "Body scan", "ar": "مسح للجسم", "mins": 10, "about": "From the toes to the crown, in spoken Arabic.", "art": "ridge"}, {"title": "Yoga Nidra · the star", "ar": "يوغا نيدرا", "mins": 10, "about": "Guided deep rest. Stay awake while the body sleeps.", "art": "dawn"}, {"title": "Body scan · guided text", "ar": "مسح للجسم", "mins": 10, "about": "A slow English body scan to read with your eyes half closed.", "art": "ripple"}, {"title": "Five slow minutes", "ar": "خمس دقايق على مهل", "mins": 5, "about": "In for four, out for six. A quiet place to start.", "art": "dunes"}]
 };
 
 const TONES = {
@@ -1335,6 +1335,11 @@ function designFrom(fmt) {
   if (f.k === "breathe" && P.breath) S.pattern = { name: P.breath.en, ar: P.breath.ar, ...P.breath.p };
   S.style = { pose: "paper", breath: "clay", tip: "paper", myth: "clay", article: "paper", listen: "night", reflect: "night", question: "clay", session: "clay", series: "paper" }[SC.type] || "paper";
   if (f.k === "video" && S.style === "paper") S.style = "night";
+  // Cover art that matches the idea: the website's Tadasana sketch for brand posts and Mountain pose,
+  // the Listen gallery art for meditations and other poses, the breathing circle for breath posts.
+  const GAL = ["dawn", "ridge", "ripple", "dunes"];
+  S.char = SC.type === "breath" ? "" : SC.type === "listen" ? ((LIB.episodes[SC.episode] || {}).art || "moon") : SC.type === "pose" && SC.pose !== "tadasana" ? GAL[Object.keys(LIB.poses).indexOf(SC.pose) % GAL.length] : "tadasana";
+  if (!CHARS[S.char]) S.char = S.char ? "tadasana" : "";
   S.dur = S.dur || f.dur || 15;
   SC = null; tab = "make"; renderEditor(); window.scrollTo(0, 0);
 }
