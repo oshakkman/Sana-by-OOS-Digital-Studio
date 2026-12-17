@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sana — Privacy</title>
+<link rel="icon" type="image/png" href="../guide/img/mark.png">
+<script>try{var s=localStorage.getItem('sana.lang');if(s==='ar'||(!s&&/^ar/i.test(navigator.language||'')))location.replace('ar.html');}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@900&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#efebe9;color:#191115;font:400 18px/1.6 'Source Sans 3',-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+[dir=rtl] body,body.ar{font-family:'IBM Plex Sans Arabic','Source Sans 3',sans-serif;font-size:17px}
+a{color:inherit}
+.top{position:sticky;top:0;background:rgba(239,235,233,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(25,17,21,.06)}
+.top div{max-width:760px;margin:0 auto;padding:0 22px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 22px 'Merriweather',serif}
+.brand img{width:34px;height:34px;border-radius:10px}.brand span{direction:ltr;unicode-bidi:isolate}
+i{font-style:normal;color:#a23923}
+nav{display:flex;gap:8px;align-items:center}
+.lang{padding:9px 14px;border-radius:999px;border:1px solid #ddd2cd;background:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.btn{padding:10px 16px;border-radius:999px;background:#191115;color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:44px 22px 60px}
+h1,h2{font-family:'Merriweather',serif;font-weight:900;letter-spacing:-.015em;line-height:1.15;margin:0}
+[dir=rtl] h1,[dir=rtl] h2{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;letter-spacing:0;line-height:1.35}
+h1{font-size:clamp(40px,8vw,64px);margin-bottom:14px}
+h2{font-size:22px;margin:34px 0 8px}
+p,li{margin:0 0 10px} ul{padding-inline-start:20px}
+.box{background:#191115;color:#efe8e5;border-radius:22px;padding:22px 24px;margin:26px 0;font-size:19px}
+.mu{color:#6e5d58;font-size:14px}
+.lat{white-space:nowrap;unicode-bidi:isolate}
+footer{max-width:760px;margin:0 auto;padding:0 22px 40px;color:#6e5d58;font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+</style></head><body class="en">
+<header class="top"><div><a class="brand" href="../guide/"><img src="../guide/img/mark.png" alt=""><span>Sana</span></a>
+<nav><a class="lang" href="ar.html" data-lang="ar">عربي</a><a class="btn" href="../">Open Sana</a></nav></div></header>
+<main>
+<h1>Privacy<i>.</i></h1>
+<p>Sana by OOS is tra.sana's studio for practice, planning and content. It runs on your phone.</p>
+<div class="box"><b>Short version:</b> nothing leaves your phone until you share it yourself.</div>
+<h2>What Sana stores<i>.</i></h2>
+<p>Your check-ins, notebook, weekly plan, post drafts and brand presets. They are saved only in your phone's browser storage for this app.</p>
+<h2>What Sana sends<i>.</i></h2>
+<p>Nothing by itself. There is no account, no server, no analytics, no ads and no tracking.</p>
+<h2>When you share<i>.</i></h2>
+<ul>
+<li><b>Posts:</b> you download a picture or video to your phone and post it yourself.</li>
+<li><b>Website changes:</b> Sana writes the request. It goes only where you send it from your phone's share menu.</li>
+<li><b>AI prompts:</b> Sana builds a prompt. Nothing is sent unless you copy and paste it into an AI tool yourself.</li>
+<li><b>Links:</b> some buttons open your own Substack or website.</li>
+</ul>
+<h2>What we can see<i>.</i></h2>
+<p>None of your content. The website host (GitHub) sees standard technical logs when the app files are downloaded, such as an IP address.</p>
+<h2>Moving or deleting<i>.</i></h2>
+<p>Settings → My data → Save my data makes a file on your phone. To delete everything, remove the app and clear Safari data for this site.</p>
+<h2>Not medical advice<i>.</i></h2>
+<p>Breath and practice suggestions are for general wellbeing. They are not medical advice.</p>
+<h2>Contact<i>.</i></h2>
+<p>OOS — Order of Systems.</p>
+<p class="mu">Last updated 17 December 2026</p>
+</main>
+<footer><a href="../guide/">Guide</a><a href="ar.html" data-lang="ar">عربي</a></footer>
+<script>try{localStorage.setItem('sana.lang','en')}catch(e){}
+document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('sana.lang',a.dataset.lang)}catch(e){}})});</script>
+</body></html>
